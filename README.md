@@ -6,7 +6,9 @@
 
 Um cartão Lovelace (Frontend) limpo e interativo para o Home Assistant, desenhado especificamente para acompanhar as suas encomendas através da integração [Correios Tracker](https://github.com/nemiro-TECH/correios_tracker_ha).
 
-> ⚠️ **IMPORTANTE:** Este repositório contém apenas o cartão visual (Frontend). Para que ele funcione, é **obrigatório** instalar e configurar primeiro a integração base [Correios Tracker (Backend)](https://github.com/nemiro-TECH/correios_tracker_ha).
+> ⛔ **REPOSITÓRIO DESCONTINUADO:** a partir da versão **0.2.0** da integração [Correios Tracker](https://github.com/nemiro-TECH/correios_tracker_ha), este cartão vem **incluído na própria integração** e é carregado automaticamente. Não instale mais este repositório.
+>
+> **Se já o tem instalado:** atualize a integração para a 0.2.0+, remova este repositório do HACS (Frontend) e apague o recurso `correios-tracker-card.js` em **Configurações > Dashboards > Recursos**. Os seus cartões `custom:correios-tracker-card` continuam a funcionar sem alterações.
 
 ---
 
